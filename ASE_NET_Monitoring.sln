@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASE_NET_Monitoring", "ASE_NET_Monitoring.csproj", "{D68CA6B1-91D7-4948-83A6-D03E748B5FA6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D68CA6B1-91D7-4948-83A6-D03E748B5FA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D68CA6B1-91D7-4948-83A6-D03E748B5FA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D68CA6B1-91D7-4948-83A6-D03E748B5FA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D68CA6B1-91D7-4948-83A6-D03E748B5FA6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A53223A9-D210-4229-A14E-B61E5C4071A4}
+	EndGlobalSection
+EndGlobal
